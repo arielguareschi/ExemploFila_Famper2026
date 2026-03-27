@@ -11,14 +11,14 @@ public class Principal {
         enqueue(new Produto(2, "Doritos", 11.90));
         enqueue(new Produto(3, "Filtro", 25.99));
         print();
-        System.out.println("Tem alguem na fila? " + !empty());
+        System.out.println("Tem alguem na fila? " + empty());
         System.out.println("Primeiro " + front());
         System.out.println("Tamanho da fila: " + size());
         System.out.println("MAAH OE, vem pra ca: " + dequeue());
         System.out.println("MAAH OE, vem pra ca: " + dequeue());
         System.out.println("MAAH OE, vem pra ca: " + dequeue());
         System.out.println("MAAH OE, vem pra ca: " + dequeue());
-        System.out.println("Tem alguem na fila? " + !empty());
+        System.out.println("Tem alguem na fila? " + empty());
 
     }
 
